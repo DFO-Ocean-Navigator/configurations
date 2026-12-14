@@ -1,0 +1,21 @@
+{
+    "ios-ciops-west_climatology": {
+        "group": "CIOPS Forecast",
+        "subgroup": "IOS CIOPS Climatology",           
+        "url": "/data/db/ios_ciops.sqlite3",
+        "name": "IOS CIOPS Climatology West 3D",
+        "quantum": "day",
+        "type": "forecast",
+        "time_dim_units": "seconds since 1950-01-01 00:00:00",
+        "model_class": "Nemo",
+        "enabled": true,
+        "attribution": "The Canadian Centre for Meteorological and Environmental Prediction",
+        "lat_var_key": "latitude",
+        "lon_var_key": "longitude",
+        "help": "https://eccc-msc.github.io/open-data/msc-data/nwp_ciops/readme_ciops_en/",
+	    "default_location": [-133, 50.5, 4],
+        "variables": {
+            "votemper": { "name": "Sea Water Potential Temperature", "units": "Celsius", "scale": [-5, 30] }
+        }
+    }
+}
